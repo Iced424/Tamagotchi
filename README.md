@@ -1,0 +1,2 @@
+# Tamagotchi
+my tamagoichi
