@@ -1,16 +1,45 @@
 ---
-title: Tamagochi
-github: https://github.com/Iced424/Tamagotchi
-description: I want to make a kawaii tamagochi as a desk accesory!
-created_at: 2026-12-19
+Title: "Tamagochi"
+Github: "https://github.com/Iced424/Tamagotchi"
+Description:  "I want to create a cool desk accessory that wont take up space on my desk but would still be convenient to interact with and see at the same time without being too disturbing." 
+Created at: 2026-12-22
 ---
-# December 19th: <Schematic Editor and Setup>
 
-Ive learned how to manage footprints, libraries, and paths within KiCad. I have also used EasyEDA to insert footprints for the switches, OLED, and XIAO-ESP32-C3. I have started wiring the schematic according to the guideline
--Added and linked custom components into the libraries
--Placed symbols and footprints for the **switches**, **OLED**, and **XIAO-ESP32-C3**
--Connected the main pins in the schematic for PCB layout
-<img width="1286" height="709" alt="Screenshot 2026-12-19 at 10 23 22 PM" src="https://github.com/user-attachments/assets/adc74d23-ae4b-448a-b9fb-200aa83528ce" />
-<img width="1640" height="850" alt="Screenshot 2026-12-19 at 10 22 48 PM" src="https://github.com/user-attachments/assets/b195c7c0-26e3-4465-a923-cc7f0344132a" />
+This project will be based off [this tutorial](https://uplink.hackclub.com/guide/tamagotchi/overview)
+# December 22th: <Project Overview> -
 
-Total time spent: 1.5h
+I drew up a design of the Tamagochi
+
+
+<img width="610" height="685" alt="Photo on 12-22-26 at 5 30 PM" src="https://github.com/user-attachments/assets/8441900f-d7cd-42c2-b418-88dfbfb8bc31" />
+
+
+### Parts List
+- XIAO-ESP32-C3
+- 1.28" Round TFT LCD Display Module
+- EC11 Rotary Encoder w/ Push Switch (5-Pin, 20 PPR, 15 mm Half/D-Shaft)
+- 12x9.5mm Piezo buzzer
+- 3.7V LiPo batt
+  
+  I decided to swap the square screen from the 0.96" I2C OLED display to a round TFT LCD Display for a cleaner look and I also replaced 3 buttons with a single Rotary encoder to keep the design a bit simpler.
+
+# Schematic 
+
+  <img width="1135" height="578" alt="Screenshot 2026-12-22 at 9 56 31 PM" src="https://github.com/user-attachments/assets/25251774-4a79-4599-bf78-409b458a36d0" />
+
+---
+### Wiring
+|XIAO Pins|Module Pins|
+|---------|-----------|
+|D0       |Encoder A  |
+|D1       |Encoder B  | 
+|D2       |X          | 
+|D3       |LCD CS     |   
+|D4       |Buzzer     |     
+|D5       |X          |    
+|D6       |LCD DC     |     
+|D7       |LCD SDA    |     
+|D8       |LCD SCL    |
+|D9       |LCD RST    |
+|D10      |Encoder SW |     
+
