@@ -6,7 +6,7 @@ Created at: 2026-12-22
 ---
 
 This project will be based off [this tutorial](https://uplink.hackclub.com/guide/tamagotchi/overview)
-# December 22th: <Project Overview> -
+# December 22th 2026: - 5 hours
 
 I drew up a design of the Tamagochi
 
@@ -23,12 +23,12 @@ I drew up a design of the Tamagochi
   
   I decided to swap the square screen from the 0.96" I2C OLED display to a round TFT LCD Display for a cleaner look and I also replaced 3 buttons with a single Rotary encoder to keep the design a bit simpler.
 
-# Schematic 
+## Schematic 
 
   <img width="1135" height="578" alt="Screenshot 2026-12-22 at 9 56 31 PM" src="https://github.com/user-attachments/assets/25251774-4a79-4599-bf78-409b458a36d0" />
 
 ---
-### Wiring
+## Wiring
 |XIAO Pins|Module Pins|
 |---------|-----------|
 |D0       |Encoder A  |
@@ -42,4 +42,19 @@ I drew up a design of the Tamagochi
 |D8       |LCD SCL    |
 |D9       |LCD RST    |
 |D10      |Encoder SW |     
+
+## PCB Layout
+I decided to mount the Xiao, battery, and Buzzer on the back
+
+<img width="1081" height="628" alt="Screenshot 2026-12-23 at 12 17 44 AM" src="https://github.com/user-attachments/assets/02cf3243-9197-459c-9f5d-e96ea80499a0" />
+
+The rotary encoder and the screen are on the front 
+
+<img width="1084" height="627" alt="Screenshot 2026-12-23 at 12 17 56 AM" src="https://github.com/user-attachments/assets/2902eaf1-9b16-4f83-99e1-ef1569c4b62d" />
+
+<img width="467" height="531" alt="Screenshot 2026-12-23 at 12 18 12 AM" src="https://github.com/user-attachments/assets/8265691f-cb85-442f-afb4-da695f1008b8" />
+
+I will try to avoid using mounting holes just so that the final build would be a little bit slimmer.
+I had to make a good amount tweaks to get everything spaced out right. This is also my first project so I had to familiarize myself with the software and the concept
+
 
