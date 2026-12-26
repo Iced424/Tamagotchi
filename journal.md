@@ -58,4 +58,5 @@ I will try to avoid using mounting holes just so that the final build would be a
 I had to make a good amount tweaks to get everything spaced out right. This is also my first project so I had to familiarize myself with the software and the concept
 
 # December 25 - 1 hour
-Today I wrote up the README and BOM.CSV and I also estimated the cost of my PCB.
+Today I wrote up the README and BOM.CSV and I also estimated the cost of my PCB.<img width="1469" height="693" alt="Screenshot 2026-12-25 at 10 32 45 PM" src="https://github.com/user-attachments/assets/0393fa25-1953-4d23-9cd5-c014c29ac4af" />
+
