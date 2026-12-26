@@ -54,7 +54,7 @@ The rotary encoder and the screen are on the front
 
 <img width="467" height="531" alt="Screenshot 2026-12-23 at 12 18 12 AM" src="https://github.com/user-attachments/assets/8265691f-cb85-442f-afb4-da695f1008b8" />
 
-I will try to avoid using mounting holes just so that the final build would be a little bit slimmer.
+
 I had to make a good amount tweaks to get everything spaced out right. This is also my first project so I had to familiarize myself with the software and the concept
 
 # December 25 - 1 hour
