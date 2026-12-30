@@ -60,3 +60,13 @@ I had to make a good amount tweaks to get everything spaced out right. This is a
 # December 25 - 1 hour
 Today I wrote up the README and BOM.CSV and I also estimated the cost of my PCB.<img width="1469" height="693" alt="Screenshot 2026-12-25 at 10 32 45 PM" src="https://github.com/user-attachments/assets/0393fa25-1953-4d23-9cd5-c014c29ac4af" />
 
+# December 30 - 2 hour
+I started working on the CAD with Onshape
+
+<img width="562" height="232" alt="Screenshot 2026-12-30 at 1 30 07 AM" src="https://github.com/user-attachments/assets/af2c8367-9971-4232-b611-09cded63d711" />
+<img width="415" height="331" alt="Screenshot 2026-12-30 at 1 29 57 AM" src="https://github.com/user-attachments/assets/cdf7f33e-6632-492a-91f7-139f4044ebf6" />
+<img width="305" height="515" alt="Screenshot 2026-12-30 at 1 29 38 AM" src="https://github.com/user-attachments/assets/1b32c735-70c3-4e40-b5be-f24dd1d0ebb9" />
+
+
+I plan to have a 2 piece enclosure. The top will have the prongs to go through the pcb and the pcb will rest on the edge of the enclosure. I have also hollowed out the inside to provide room for the components.
+As of now, I think making a pad for hot glue is a suitable method for attaching the 2 enclosure pieces
